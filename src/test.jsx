@@ -124,7 +124,7 @@ function HidraulikeGora() {
                                 <span>PH</span>
                             </div>
                             <div className="header-text">
-                                <h1>Punime Hidraulike</h1>
+                                <h1>Punime Hidraulike- Ermali</h1>
                                 <p>Shërbime Profesionale Hidraulike</p>
                             </div>
                         </div>
